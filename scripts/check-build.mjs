@@ -48,7 +48,7 @@ for (const theme of themes) {
   const html = readFileSync(join(themeOutput, theme.slug, "index.html"), "utf8");
   assert(html.includes(`/screenshots/${theme.slug}.webp`), `${theme.slug} must display its WebP screenshot`);
   assert(html.includes(`<title>${theme.display} | 76 Awesome Oranges</title>`), `${theme.slug} must have a unique title`);
-  assert(sitemap.includes(`https://000000076.xyz/themes/${theme.slug}/`), `${theme.slug} must appear in the sitemap`);
+  assert(sitemap.includes(`https://www.000000076.xyz/themes/${theme.slug}/`), `${theme.slug} must appear in the sitemap`);
   if (theme.placeholder) {
     assert(html.includes("coming soon"), `${theme.slug} must be marked coming soon`);
     assert(!html.includes("# Clone this theme"), `${theme.slug} must not show clone instructions`);
