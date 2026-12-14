@@ -3,6 +3,8 @@ permalink: false
 ---
 # 76 Awesome Oranges
 
+[![Deploy to xmit](https://github.com/adamdjbrett/000000076/actions/workflows/xmit-deploy.yml/badge.svg?branch=main)](https://github.com/adamdjbrett/000000076/actions/workflows/xmit-deploy.yml)
+
 A hand-picked directory of 76 Eleventy themes by [Adam DJ Brett](https://adamdjbrett.com), built with [BuildAwesome](https://buildawesome.one/) and [Blades CSS](https://blades.ninja/).
 
 - Site: <https://000000076.xyz/>
@@ -45,3 +47,5 @@ Each theme record keeps the fields `slug`, `name`, `display`, `description`, `de
 ## License
 
 MIT. See `LICENSE.md`.
+
+Thanks to [xmit.co](https://xmit.co) for hosting.
