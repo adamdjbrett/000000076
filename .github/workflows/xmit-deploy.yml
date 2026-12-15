@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
-      SITE_URL: https://www.000000076.xyz
+      SITE_URL: https://000000076.xyz
       XMIT_TEAM: ${{ vars.XMIT_TEAM }}
     steps:
       - uses: actions/checkout@v7

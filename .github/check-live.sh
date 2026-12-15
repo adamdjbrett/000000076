@@ -3,7 +3,7 @@ set -euo pipefail
 
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT
-site=https://www.000000076.xyz
+site=https://000000076.xyz
 
 check_url() {
   local url=$1 expected=$2 actual status
@@ -24,7 +24,7 @@ check_url() {
 }
 
 verify() {
-  check_url 'https://000000076.xyz/about/?check=deploy' "301 $site/about/?check=deploy" || return 1
+  check_url 'https://www.000000076.xyz/about/' "301 $site/about/" || return 1
   check_url "$site/" '200 ' || return 1
   grep -Fq "$site" "$work/body" || { echo "Production URL missing from homepage"; return 1; }
   check_url "$site/xmit-release.txt" '200 ' || return 1
